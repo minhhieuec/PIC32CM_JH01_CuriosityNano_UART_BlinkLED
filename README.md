@@ -19,8 +19,10 @@ MPLAB X IDE v6.25
 
 
 ## Output
-LED at pin PA19 will blink every 500ms.
+1. LED at pin PA19 will blink every 500ms.
 
-UART string output at baud rate 115200 every 500ms.
+2. UART string output at baud rate 115200 every 500ms.
 
 `Toggling LED at 500 milliSeconds rate`
+
+3. Click the SW1 (PIN PA27) to change LED blink rate 500/1000/2000/4000 ms.
